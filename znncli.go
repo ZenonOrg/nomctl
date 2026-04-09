@@ -150,6 +150,10 @@ var znnCliSubcommands = []*cli.Command{
 	znnCliSpvGetState,
 	znnCliSpvGetHeader,
 	znnCliSpvVerifyTx,
+	znnCliGovernanceCreate,
+	znnCliGovernanceVote,
+	znnCliGovernanceExecute,
+	znnCliGovernanceGet,
 }
 
 var znnCliCommand = cli.Command{

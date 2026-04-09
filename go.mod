@@ -51,4 +51,4 @@ require (
 	gopkg.in/natefinch/npipe.v2 v2.0.0-20160621034901-c1b8fa8bdcce // indirect
 )
 
-replace github.com/zenon-network/go-zenon => github.com/hypercore-one/hyperqube_z v0.0.0-20241212025544-714b2282baad
+replace github.com/zenon-network/go-zenon => ../go-zenon

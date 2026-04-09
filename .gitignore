@@ -19,3 +19,5 @@ go.work
 
 # Build directory
 build/
+nomctl
+.DS_Store

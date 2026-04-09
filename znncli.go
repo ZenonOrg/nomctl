@@ -169,6 +169,37 @@ var znnCliSubcommands = []*cli.Command{
 	znnCliPortalRotateEpoch,
 	znnCliPortalGetEpoch,
 	znnCliPortalGetCurrentEpoch,
+	// Commit Channels
+	znnCliCommitChannelsCreateChannel,
+	znnCliCommitChannelsSubmitClaim,
+	znnCliCommitChannelsResolveClaim,
+	znnCliCommitChannelsTombstoneClaim,
+	znnCliCommitChannelsFreezeChannel,
+	znnCliCommitChannelsGetChannel,
+	znnCliCommitChannelsGetClaim,
+	// GALV
+	znnCliGalvVerifyLineage,
+	znnCliGalvGetVerificationResult,
+	// DID
+	znnCliDIDCreateIdentity,
+	znnCliDIDAddVerificationMethod,
+	znnCliDIDRemoveVerificationMethod,
+	znnCliDIDSetServiceEndpoint,
+	znnCliDIDResolveIdentity,
+	znnCliDIDGetDocument,
+	znnCliDIDGetVerificationMethod,
+	znnCliDIDGetServiceEndpoint,
+	// Sentinel Validator
+	znnCliSentinelValidatorRegisterRule,
+	znnCliSentinelValidatorValidateTransition,
+	znnCliSentinelValidatorGetValidationStatus,
+	znnCliSentinelValidatorGetValidationRule,
+	znnCliSentinelValidatorGetValidationResult,
+	znnCliSentinelValidatorGetRuleCount,
+	// Commitments
+	znnCliCommitmentsCreate,
+	znnCliCommitmentsReveal,
+	znnCliCommitmentsGet,
 }
 
 var znnCliCommand = cli.Command{

@@ -146,6 +146,10 @@ var znnCliSubcommands = []*cli.Command{
 	znnCliPtlcUnlock,
 	znnCliPtlcReclaim,
 	znnCliPtlcGetById,
+	znnCliSpvSubmitHeaders,
+	znnCliSpvGetState,
+	znnCliSpvGetHeader,
+	znnCliSpvVerifyTx,
 }
 
 var znnCliCommand = cli.Command{

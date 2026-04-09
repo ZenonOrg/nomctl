@@ -154,6 +154,21 @@ var znnCliSubcommands = []*cli.Command{
 	znnCliGovernanceVote,
 	znnCliGovernanceExecute,
 	znnCliGovernanceGet,
+	znnCliPortalGetEbtcInfo,
+	znnCliPortalGetEbtcBalance,
+	znnCliPortalGetDeposit,
+	znnCliPortalRegisterDeposit,
+	znnCliPortalRegisterRelayer,
+	znnCliPortalGetRelayer,
+	znnCliPortalWithdrawalRequest,
+	znnCliPortalGetWithdrawal,
+	znnCliPortalGetWithdrawalCount,
+	znnCliPortalApproveWithdrawal,
+	znnCliPortalPublishDKG,
+	znnCliPortalGetDKG,
+	znnCliPortalRotateEpoch,
+	znnCliPortalGetEpoch,
+	znnCliPortalGetCurrentEpoch,
 }
 
 var znnCliCommand = cli.Command{
